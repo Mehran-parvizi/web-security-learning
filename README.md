@@ -2,7 +2,7 @@
 
 Hands-on security testing in authorized training environments. Every writeup includes the raw HTTP request/response, root cause, impact and remediation — so anyone can reproduce it.
 
-**5 labs solved · Burp Suite · Kali Linux · Python**
+**6 labs solved · Burp Suite · Kali Linux · Python**
 
 | # | Lab | Vulnerability | Severity | Evidence |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@ Hands-on security testing in authorized training environments. Every writeup inc
 | 3 | User ID Controlled by Request Parameter | IDOR | 6.5 Medium | [Writeup](portswigger-labs/03-user-id-controlled-by-parameter.md) |
 | 4 | Username Enumeration via Subtly Different Responses | Authentication | 5.3 Medium | [Writeup](portswigger-labs/04-username-enumeration-subtle-responses.md) |
 | 5 | Username Enumeration via Response Timing | Timing Side Channel | 5.3 Medium | [Writeup](portswigger-labs/05-username-enumeration-response-timing.md) |
+| 6 | Reflected XSS in HTML Context | Cross-Site Scripting | 6.1 Medium | [Writeup](portswigger-labs/06-reflected-xss-html-context.md) |
 
 ## Skills demonstrated
 
