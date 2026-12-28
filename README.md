@@ -1,54 +1,34 @@
-# Web Application Security Learning Portfolio
+# Web Application Security Portfolio
 
-This repository documents my hands-on learning journey in Web Application Security, with a focus on vulnerability identification, HTTP analysis, access control testing, authentication security, and professional vulnerability reporting.
+Hands-on security testing in authorized training environments. Every writeup includes the raw HTTP request/response, root cause, impact and remediation — so anyone can reproduce it.
 
-## Objectives
+**5 labs solved · Burp Suite · Kali Linux · Python**
 
-- Build a strong foundation in web application security.
-- Develop practical skills using Burp Suite and Linux.
-- Understand how common web vulnerabilities occur.
-- Practice identifying and validating vulnerabilities in authorized environments.
-- Improve technical documentation and vulnerability reporting skills.
-- Progress toward professional web application penetration testing.
+| # | Lab | Vulnerability | Severity | Evidence |
+|---|---|---|---|---|
+| 1 | Unprotected Admin Functionality | Broken Access Control | 9.8 Critical | [Writeup](portswigger-labs/01-unprotected-admin-functionality.md) |
+| 2 | Username Enumeration via Different Responses | Authentication | 5.3 Medium | [Writeup](portswigger-labs/02-username-enumeration.md) |
+| 3 | User ID Controlled by Request Parameter | IDOR | 6.5 Medium | [Writeup](portswigger-labs/03-user-id-controlled-by-parameter.md) |
+| 4 | Username Enumeration via Subtly Different Responses | Authentication | 5.3 Medium | [Writeup](portswigger-labs/04-username-enumeration-subtle-responses.md) |
+| 5 | Username Enumeration via Response Timing | Timing Side Channel | 5.3 Medium | [Writeup](portswigger-labs/05-username-enumeration-response-timing.md) |
 
-## Tools and Technologies
+## Skills demonstrated
 
-- Burp Suite Community Edition
-- Kali Linux
-- Firefox Developer Tools
-- PortSwigger Web Security Academy
-- HTTP/HTTPS
+- **Access control:** IDOR, missing server-side authorization, vertical privilege escalation
+- **Authentication:** username enumeration via response body, status code and timing
+- **Tooling:** Burp Suite Repeater & Intruder, manual HTTP analysis, Kali Linux
+- **Reporting:** CVSS scoring, root-cause analysis, remediation, evidence redaction
 
-## Completed Training Labs
-## Completed Training Labs
+## Repository structure
 
-| # | Lab | Vulnerability | Status |
-|---|-----|---------------|--------|
-| 1 | [Unprotected Admin Functionality](portswigger-labs/01-unprotected-admin-functionality.md) | Broken Access Control | Solved |
-| 2 | [Username Enumeration via Different Responses](portswigger-labs/02-username-enumeration.md) | Authentication / Username Enumeration | Solved |
-| 3 | [User ID Controlled by Request Parameter](portswigger-labs/03-user-id-controlled-by-parameter.md) | IDOR / Horizontal Privilege Escalation | Solved |
-| 4 | [Username Enumeration via Subtly Different Responses](portswigger-labs/04-username-enumeration-subtle-responses.md) | Authentication / Username Enumeration | Solved |
-| 5 | [Username Enumeration via Response Timing](portswigger-labs/05-username-enumeration-response-timing.md) | Authentication / Timing Side Channel | Solved |
-## Current Learning Topics
+- `portswigger-labs/` — one writeup per lab
+- `tools/` — Python scripts used during testing
+- `evidence/` — screenshots of requests, responses and lab confirmations
 
-- HTTP Fundamentals
-- Authentication and Session Management
-- Access Control and IDOR
-- JavaScript Fundamentals
-- Vulnerability Reporting
+## Scope and ethics
 
-## Learning Resources
-
-- [PortSwigger Web Security Academy](https://portswigger.net/web-security)
-- [OWASP](https://owasp.org/)
-- [MDN Web Docs](https://developer.mozilla.org/)
-
-## Scope and Ethics
-
-All security testing documented in this repository is performed in intentionally vulnerable training environments or within explicitly authorized testing scopes.
-
-Sensitive information, authentication tokens, private API keys, and third-party user data are excluded from public documentation.
+All testing was performed in intentionally vulnerable PortSwigger training environments. No real-world targets were tested. Session cookies, API keys and passwords are redacted.
 
 ## Disclaimer
 
-This repository represents ongoing practical training and skill development. Training lab solutions are not presented as real-world vulnerability discoveries.
+This repository documents ongoing training and skill development. Lab solutions are not presented as real-world vulnerability discoveries.
