@@ -13,6 +13,8 @@
 
 **CVSS 3.1:** `AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N` — **5.3 Medium**
 
+**Evidence:** [request](../evidence/lab-05-request.png)
+
 > This report documents security testing performed in an intentionally vulnerable PortSwigger training environment. It is not a real-world bug bounty finding.
 
 ---
