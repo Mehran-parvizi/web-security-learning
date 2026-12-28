@@ -19,6 +19,7 @@ Hands-on security testing in authorized training environments. Every writeup inc
 | 11 | SSRF Against the Local Server | Server-Side Request Forgery | 9.1 Critical | [Writeup](portswigger-labs/11-ssrf-basic-local-server.md) |
 | 12 | RCE via Web Shell Upload | File Upload | 8.8 High | [Writeup](portswigger-labs/12-file-upload-rce-web-shell.md) |
 | 13 | OS Command Injection — Simple Case | OS Command Injection | 9.8 Critical | [Writeup](portswigger-labs/13-os-command-injection-simple.md) |
+| 14 | DOM XSS in document.write Sink | DOM-based XSS | 6.1 Medium | [Writeup](portswigger-labs/14-dom-xss-document-write.md) |
 
 ## Skills demonstrated
 
