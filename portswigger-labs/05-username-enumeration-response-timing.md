@@ -11,6 +11,8 @@
 
 **Lab URL:** https://portswigger.net/web-security/authentication/password-based/lab-username-enumeration-via-response-timing
 
+**CVSS 3.1:** `AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N` — **5.3 Medium**
+
 > This report documents security testing performed in an intentionally vulnerable PortSwigger training environment. It is not a real-world bug bounty finding.
 
 ---
