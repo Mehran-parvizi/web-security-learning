@@ -41,57 +41,94 @@ The response contains the search term inside the results heading.
 
 Using Burp Suite, capture the search request:
 
-```http
+~~~http
 GET /?search=test HTTP/2
 Host: <lab-host>
-Step 3: Inject the Payload
+~~~
+
+### Step 3: Inject the Payload
+
 Send the request to Burp Repeater and replace the search value:
 
-http
+~~~http
 GET /?search=<script>alert(1)</script> HTTP/2
-Step 4: Verify Execution
+~~~
+
+### Step 4: Verify Execution
+
 The response contains the payload unencoded:
 
-html
+~~~html
 <h1>0 search results for '<script>alert(1)</script>'</h1>
+~~~
+
 The browser executes the script and the lab displays the solved confirmation.
 
-3. Expected Behavior
+---
+
+## 3. Expected Behavior
+
 User-supplied input should be output-encoded according to the context in which it is rendered.
 
 HTML special characters should be escaped so that input is treated as text, not markup.
 
-4. Observed Behavior
-The search parameter is reflected verbatim into the HTML response.
+---
 
-The <script> tag is not encoded and is executed by the browser.
+## 4. Observed Behavior
 
-5. Security Impact
-Confirmed Impact
-An attacker can execute arbitrary JavaScript in a victim's browser by crafting a URL with a malicious search parameter.
+The `search` parameter is reflected verbatim into the HTML response.
 
-Potential Impact
+The `<script>` tag is not encoded and is executed by the browser.
+
+---
+
+## 5. Security Impact
+
+### Confirmed Impact
+
+An attacker can execute arbitrary JavaScript in a victim's browser by crafting a URL with a malicious `search` parameter.
+
+### Potential Impact
+
 Reflected XSS can be used to steal session cookies, perform actions as the victim, redirect to malicious sites, or modify page content.
 
-6. Root Cause
+---
+
+## 6. Root Cause
+
 The application inserts user-controlled input into the HTML response without context-aware output encoding.
 
-7. Remediation
-Apply context-aware output encoding to all user-supplied data.
-Escape HTML special characters (<, >, &, ", ').
-Use a templating engine with auto-escaping enabled.
-Deploy a Content Security Policy as defense in depth.
-Validate and sanitize input where appropriate.
-8. Tools Used
-Burp Suite Community Edition
-Burp Repeater
-Web Browser
-PortSwigger Web Security Academy
-9. Key Takeaways
-Reflected input must be encoded before being placed in HTML.
-A single unencoded reflection is enough for XSS.
-Context matters: HTML, attribute, JavaScript and URL contexts need different encoding.
-CSP reduces impact but does not fix the root cause.
-10. References
-PortSwigger: Cross-Site Scripting
-OWASP: XSS Prevention Cheat Sheet
+---
+
+## 7. Remediation
+
+1. Apply context-aware output encoding to all user-supplied data.
+2. Escape HTML special characters (`<`, `>`, `&`, `"`, `'`).
+3. Use a templating engine with auto-escaping enabled.
+4. Deploy a Content Security Policy as defense in depth.
+5. Validate and sanitize input where appropriate.
+
+---
+
+## 8. Tools Used
+
+- Burp Suite Community Edition
+- Burp Repeater
+- Web Browser
+- PortSwigger Web Security Academy
+
+---
+
+## 9. Key Takeaways
+
+- Reflected input must be encoded before being placed in HTML.
+- A single unencoded reflection is enough for XSS.
+- Context matters: HTML, attribute, JavaScript and URL contexts need different encoding.
+- CSP reduces impact but does not fix the root cause.
+
+---
+
+## 10. References
+
+- [PortSwigger: Cross-Site Scripting](https://portswigger.net/web-security/cross-site-scripting)
+- [OWASP: XSS Prevention Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html)
