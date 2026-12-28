@@ -12,6 +12,8 @@
 **Lab URL:**
 https://portswigger.net/web-security/access-control/lab-user-id-controlled-by-request-parameter
 
+**CVSS 3.1:** `AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N` — **6.5 Medium**
+
 > This report documents a vulnerability reproduced in an intentionally vulnerable training environment. It is not a real-world bug bounty finding.
 
 ---
