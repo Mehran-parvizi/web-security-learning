@@ -18,6 +18,7 @@ Hands-on security testing in authorized training environments. Every writeup inc
 | 10 | CSRF with No Defenses | Cross-Site Request Forgery | 6.5 Medium | [Writeup](portswigger-labs/10-csrf-no-defenses.md) |
 | 11 | SSRF Against the Local Server | Server-Side Request Forgery | 9.1 Critical | [Writeup](portswigger-labs/11-ssrf-basic-local-server.md) |
 | 12 | RCE via Web Shell Upload | File Upload | 8.8 High | [Writeup](portswigger-labs/12-file-upload-rce-web-shell.md) |
+| 13 | OS Command Injection — Simple Case | OS Command Injection | 9.8 Critical | [Writeup](portswigger-labs/13-os-command-injection-simple.md) |
 
 ## Skills demonstrated
 
