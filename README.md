@@ -13,6 +13,7 @@ Hands-on security testing in authorized training environments. Every writeup inc
 | 5 | Username Enumeration via Response Timing | Timing Side Channel | 5.3 Medium | [Writeup](portswigger-labs/05-username-enumeration-response-timing.md) |
 | 6 | Reflected XSS in HTML Context | Cross-Site Scripting | 6.1 Medium | [Writeup](portswigger-labs/06-reflected-xss-html-context.md) |
 | 7 | Stored XSS in HTML Context | Cross-Site Scripting | 6.1 Medium | [Writeup](portswigger-labs/07-stored-xss-html-context.md) |
+| 8 | SQL Injection in WHERE Clause | SQL Injection | 7.5 High | [Writeup](portswigger-labs/08-sqli-where-clause-hidden-data.md) |
 
 ## Skills demonstrated
 
