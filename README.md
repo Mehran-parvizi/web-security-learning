@@ -14,6 +14,7 @@ Hands-on security testing in authorized training environments. Every writeup inc
 | 6 | Reflected XSS in HTML Context | Cross-Site Scripting | 6.1 Medium | [Writeup](portswigger-labs/06-reflected-xss-html-context.md) |
 | 7 | Stored XSS in HTML Context | Cross-Site Scripting | 6.1 Medium | [Writeup](portswigger-labs/07-stored-xss-html-context.md) |
 | 8 | SQL Injection in WHERE Clause | SQL Injection | 7.5 High | [Writeup](portswigger-labs/08-sqli-where-clause-hidden-data.md) |
+| 9 | SQL Injection — Login Bypass | SQL Injection | 9.1 Critical | [Writeup](portswigger-labs/09-sqli-login-bypass.md) |
 
 ## Skills demonstrated
 
