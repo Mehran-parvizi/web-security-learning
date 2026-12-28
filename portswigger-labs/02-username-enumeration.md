@@ -12,6 +12,8 @@
 **Lab URL:**
 https://portswigger.net/web-security/authentication/password-based/lab-username-enumeration-via-different-responses
 
+**CVSS 3.1:** `AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N` — **5.3 Medium**
+
 > This report documents an intentionally vulnerable training application. It is not a real-world bug bounty finding.
 
 ---
