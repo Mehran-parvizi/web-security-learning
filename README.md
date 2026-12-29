@@ -23,6 +23,7 @@ Hands-on security testing in authorized training environments. Every writeup inc
 | 15 | Excessive Trust in Client-Side Controls | Business Logic | 7.5 High | [Writeup](portswigger-labs/15-business-logic-client-side-controls.md) |
 | 16 | RCE via Polyglot Web Shell Upload | File Upload | 8.8 High | [Writeup](portswigger-labs/16-file-upload-polyglot-web-shell.md) |
 | 17 | JWT Algorithm Confusion (No Exposed Key) | JWT | 9.1 Critical | [Writeup](portswigger-labs/17-jwt-algorithm-confusion.md) |\
+| 18 | SSTI in an Unknown Language (Handlebars) | Server-Side Template Injection | 9.8 Critical | [Writeup](portswigger-labs/18-ssti-handlebars.md) |
 
 ## Skills demonstrated
 
