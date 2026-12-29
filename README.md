@@ -22,6 +22,7 @@ Hands-on security testing in authorized training environments. Every writeup inc
 | 14 | DOM XSS in document.write Sink | DOM-based XSS | 6.1 Medium | [Writeup](portswigger-labs/14-dom-xss-document-write.md) |
 | 15 | Excessive Trust in Client-Side Controls | Business Logic | 7.5 High | [Writeup](portswigger-labs/15-business-logic-client-side-controls.md) |
 | 16 | RCE via Polyglot Web Shell Upload | File Upload | 8.8 High | [Writeup](portswigger-labs/16-file-upload-polyglot-web-shell.md) |
+| 17 | JWT Algorithm Confusion (No Exposed Key) | JWT | 9.1 Critical | [Writeup](portswigger-labs/17-jwt-algorithm-confusion.md) |\
 
 ## Skills demonstrated
 
